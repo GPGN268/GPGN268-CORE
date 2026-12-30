@@ -2,9 +2,9 @@
 
 ### 1. Create a project repository
 - Choose a team leader to create a new private repository for your project _within the GPGN268-SP2027 organization_ (can transfer to personal accounts later if desired). Go to https://github.com/orgs/GPGN268-SP2027/repositories  and click the big green “New repository” button.
-	- Use the prefix "SP2026-FPXX-", where "XX" is your group number (check it [here](https://docs.google.com/spreadsheets/d/1W0ATwOCGvsfKv23nqrKC1H2vZi7Bu9Tkc0Ui2fSUgsA/edit?usp=sharing)), followed by a short descriptive name, for example:
+	- Use the prefix "SP2027-FPXX-", where "XX" is your group number (check it [here](https://docs.google.com/spreadsheets/d/1W0ATwOCGvsfKv23nqrKC1H2vZi7Bu9Tkc0Ui2fSUgsA/edit?usp=sharing)), followed by a short descriptive name, for example:
 
-		``SP2026-FP01-mars-seismo``
+		``SP2027-FP01-mars-seismo``
 
 When you initialize the repository, select to include a [README.md](http://readme.md/) 
 
