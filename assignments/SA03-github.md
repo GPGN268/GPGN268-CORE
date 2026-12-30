@@ -53,7 +53,7 @@ $ cd ~/work/classes/GPGN268/coursework-yourlastname
 
 ⚠️ Sorry I got stuck in class, you can try this. After 
 ```
-$ git remote add origin git@github.com:GPGN268/coursework-yourlastname.git
+$ git remote add origin git@github.com:GPGN268-SP2027/coursework-yourlastname.git
 ```
 You should do
 ```

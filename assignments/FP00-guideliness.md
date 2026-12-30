@@ -43,8 +43,8 @@ A final project repository with a remote hosted on GitHub. The repository should
 	-   Summary of the results.
 	- Contribution statement describing the role of each group member
 	-   References
-2.  An `enviroment.yml` file with a proper environment name and list of all libraries needed for your project (see example [here](https://github.com/GPGN-268/GPGN268-CORE/blob/main/environment.yml))
-3. A directory tree for your project that follows [best practices in scientific computing](https://github.com/GPGN-268/GPGN268-CORE/blob/main/lecture-notes/L03-files-directories.md)
+2.  An `enviroment.yml` file with a proper environment name and list of all libraries needed for your project (see how to export one [here](https://gpgn268.github.io/GPGN268-BOOK/conda-vscode/#exporting-and-importing-your-conda-environment))
+3. A directory tree for your project that follows [best practices in scientific computing](https://gpgn268.github.io/GPGN268-BOOK/filesndir-commandline/#file-and-directory-organization)
 4. All code necessary to reproduce your analysis (Bash scripts, python scripts, auxiliary Jupyter notebooks) + a main Jupyter notebook containing your results and figures.
 
 #### ‼️ Example

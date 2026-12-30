@@ -3,7 +3,7 @@
 Due end of day April 1st
 
 ### Task 1
-- Create a repository in **your own github** (not the GPGN268 organization) called `lastname-pair-programming`
+- Create a repository in **your own github** (not the GPGN268-SP2027 organization) called `lastname-pair-programming`
 - Clone the empty repository to the local root GPGN268 directory on your computer. Make sure you use the URL of your own repository, by checking the `SSH` option. The address should start with `git@github.com`.
 
 ```
